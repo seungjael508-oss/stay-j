@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StAY-J 시니어 라이프 플랫폼</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&family=Noto+Sans+KR:wght@300;400;500&family=Cormorant+Garamond:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header id="site-header" class="site-header">
+      <a herf="'#hero" class="logo">
+        <span class="logo-stay">Stay</span><span class="logo-j">J</span>
+        <span clsaa="logo-tag">시니어 라이프 플랫폼</span>
+      </a>
+
+      <nav>
+        <a href="#about">스페이스비트원</a>
+        <a href="#services">서비스</a>
+        <a href="#contact" class="nav cta">상담문의</a>
+      </nav>
+    </header>
+    <section class="hero" id="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-grid-lines"></div>
+
+      <div class="container">
+        <div class="hero-inner">
+          <div class="hero-left">
+            <div class="hero-eyebrow">시니어 라이프의 새 기준</div>
+
+            <h1 class="hero-title">
+              노년의 삶을 <br />
+              <em>품격있게</em><br />
+              설계합니다
+            </h1>
+
+            <p class="hero-sub">
+              잠깐앱, 실버주택 매칭, 가점계산기까지,<br />
+              시니어 주거, 돌봄, 상담을 하나로 연결하는 플랫폼 StayJ입니다.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#services" class="btn-primary">서비스 알아보기</a>
+              <a href="#contact" class="btn-secondary">
+                무료 상담 신청
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M3 8H13M9 4L13 8L9 12"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-right">
+            <div class="hero-card-stack">
+              <div class="hero-mini-card left">
+                <div class="mini-label">핵심 서비스</div>
+                <div class="mini-val">3가지</div>
+                <div class="mini-desc">시니어 라이프 솔루션</div>
+              </div>
+
+              <div class="hero-mini-card right">
+                <div class="mini-label">서비스 영역</div>
+                <div class="mini-val">B2C + B2B</div>
+                <div class="mini-desc">개인 상담과 제휴 연결</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="about-section reveal" id="about">
+      <div class="section-label">Company</div>
+      <h2 class="section-title">스페이스비트원</h2>
+      <p class="section-desc">
+        스테이 제이는 스페이스비트원이 운영하는 시니어 라이프 플랫폼으로,
+        주거·돌봄·상담을 더 쉽게 연결하는 서비스를 만듭니다.
+      </p>
+    </section>
+
+    <section class="services-section" id="services">
+      <div class="services-header">
+        <div>
+          <div class="section-label">핵심 서비스</div>
+          <h2 class="section-title">StayJ가<br />할 수 있는 것</h2>
+        </div>
+        <p class="section-desc">
+          기술과 현장 경험이 만나는 지점.<br />
+          세 가지 서비스가 시니어의 삶을 연결합니다.
+        </p>
+      </div>
+
+      <div class="cards-grid">
+        <a href="#detail-1" class="service-card reveal">
+          <div class="card-num">01</div>
+          <div class="card-icon">📍</div>
+          <div class="card-title">잠깐 앱</div>
+          <p class="card-desc">
+            치매 어르신 보호자를 위한 위치 기반 안심 케어 서비스입니다.
+          </p>
+          <span class="card-link">자세히 보기 →</span>
+        </a>
+
+        <a href="#detail-2" class="service-card reveal delay-1">
+          <div class="card-num">02</div>
+          <div class="card-icon">🏡</div>
+          <div class="card-title">실버주택 매칭</div>
+          <p class="card-desc">
+            예산·입지·시설 조건에 맞는 시니어 주거 정보를 쉽게 비교하고
+            연결합니다.
+          </p>
+          <span class="card-link">자세히 보기 →</span>
+        </a>
+
+        <a href="#detail-3" class="service-card reveal delay-2">
+          <div class="card-num">03</div>
+          <div class="card-icon">📊</div>
+          <div class="card-title">가점 계산기</div>
+          <p class="card-desc">
+            복잡한 기준을 정리해 청약 상담과 판단을 더 쉽게 돕는 도구입니다.
+          </p>
+          <span class="card-link">자세히 보기 →</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="detail-section" id="detail">
+      <div class="section-label detail-header-label">서비스 상세</div>
+      <h2 class="section-title detail-header-title">
+        각 서비스를<br />더 깊이 알아보세요
+      </h2>
+
+      <div class="detail-block reveal" id="detail-1">
+        <div class="detail-visual">
+          <div class="detail-visual-icon">📍</div>
+          <div class="detail-visual-label">Jamkkan App</div>
+        </div>
+        <div class="detail-content">
+          <div class="detail-num">01</div>
+          <h3 class="detail-title">잠깐 — 치매 어르신 안심 위치 앱</h3>
+          <p class="detail-desc">
+            보호자의 불안을 줄이기 위해 위치 확인과 케어 흐름을 더 쉽게 돕는
+            서비스입니다.
+          </p>
+          <ul class="feature-list">
+            <li>보호자 중심 위치 확인 구조</li>
+            <li>이탈 알림과 케어 흐름 관리</li>
+            <li>가족·시설 연계 활용 가능</li>
+            <li>시니어 보호 서비스 확장 기반</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="detail-block reverse reveal" id="detail-2">
+        <div class="detail-visual">
+          <div class="detail-visual-icon">🏡</div>
+          <div class="detail-visual-label">Silver Housing Match</div>
+        </div>
+        <div class="detail-content">
+          <div class="detail-num">02</div>
+          <h3 class="detail-title">실버주택 매칭</h3>
+          <p class="detail-desc">
+            고객의 조건에 맞는 실버주택 정보를 더 빠르고 쉽게 찾을 수 있도록
+            연결합니다.
+          </p>
+          <ul class="feature-list">
+            <li>입지·예산·시설 기준 비교</li>
+            <li>조건 기반 추천 흐름</li>
+            <li>상담 연결 중심 랜딩 구조</li>
+            <li>B2C와 운영사 연결 모두 대응</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="detail-block reveal" id="detail-3">
+        <div class="detail-visual">
+          <div class="detail-visual-icon">📊</div>
+          <div class="detail-visual-label">Point Calculator</div>
+        </div>
+        <div class="detail-content">
+          <div class="detail-num">03</div>
+          <h3 class="detail-title">가점 계산기</h3>
+          <p class="detail-desc">
+            복잡한 기준을 빠르게 정리하고 상담 현장에서 바로 활용할 수 있도록
+            돕는 도구입니다.
+          </p>
+          <ul class="feature-list">
+            <li>가점 계산 흐름 단순화</li>
+            <li>상담 보조 도구로 활용</li>
+            <li>현장 대응 효율 향상</li>
+            <li>B2B 도입 확장 가능</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="b2b-section" id="b2b">
+      <div class="b2b-inner">
+        <div class="b2b-content">
+          <div class="section-label">제휴 &amp; B2B</div>
+          <h2 class="section-title">함께 성장할<br />파트너를 찾습니다</h2>
+          <p class="section-desc">
+            요양원·실버타운 운영사, 사회복지법인, 시니어 관련 기업과의 제휴를
+            환영합니다.
+          </p>
+          <div class="b2b-tags">
+            <span class="b2b-tag">요양원 · 요양병원</span>
+            <span class="b2b-tag">실버타운 운영사</span>
+            <span class="b2b-tag">사회복지법인</span>
+            <span class="b2b-tag">디벨로퍼 · 시행사</span>
+            <span class="b2b-tag">케어 스타트업</span>
+            <span class="b2b-tag">지자체 · 공공기관</span>
+          </div>
+        </div>
+
+        <div class="b2b-cards">
+          <div class="b2b-card reveal">
+            <div class="b2b-card-icon">🤝</div>
+            <div>
+              <h4>입주자 연결</h4>
+              <p>
+                실버주택·요양 관련 운영사와 수요자를 더 효율적으로 연결하는
+                구조를 지향합니다.
+              </p>
+            </div>
+          </div>
+
+          <div class="b2b-card reveal">
+            <div class="b2b-card-icon">📱</div>
+            <div>
+              <h4>잠깐 앱 협업</h4>
+              <p>
+                시니어 보호 서비스가 필요한 기관과 협업 모델을 검토할 수
+                있습니다.
+              </p>
+            </div>
+          </div>
+
+          <div class="b2b-card reveal">
+            <div class="b2b-card-icon">🏗️</div>
+            <div>
+              <h4>시니어 주거 컨설팅</h4>
+              <p>
+                시니어 주거 사업과 상담 구조에 대한 실무형 협업 논의가
+                가능합니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-inner">
+        <div class="section-label">문의하기</div>
+        <h2 class="section-title">무엇이든<br />여쭤보세요</h2>
+        <p class="section-desc">
+          서비스 이용, 제휴 제안, 상담 문의를 남겨주세요.
+        </p>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <label for="name">성함</label>
+            <input
+              id="name"
+              name="name"
+              type="text"
+              placeholder="홍길동"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">연락처</label>
+            <input
+              id="phone"
+              name="phone"
+              type="tel"
+              placeholder="010-0000-0000"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="organization">소속 · 기관</label>
+            <input
+              id="organization"
+              name="organization"
+              type="text"
+              placeholder="회사명 또는 개인"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="inquiryType">문의 유형</label>
+            <select id="inquiryType" name="inquiryType" required>
+              <option value="">선택하세요</option>
+              <option value="jamkkan">잠깐 앱 도입</option>
+              <option value="housing">실버주택 입주 상담</option>
+              <option value="calculator">가점 계산기 이용</option>
+              <option value="b2b">B2B 제휴 제안</option>
+              <option value="etc">기타</option>
+            </select>
+          </div>
+
+          <div class="form-group full">
+            <label for="message">문의 내용</label>
+            <textarea
+              id="message"
+              name="message"
+              placeholder="궁금하신 점을 자유롭게 적어주세요."
+              required
+            ></textarea>
+          </div>
+
+          <div class="form-group full consent-group">
+            <label class="consent-check">
+              <input type="checkbox" name="privacyConsent" required />
+              <span>개인정보 수집 및 이용에 동의합니다.</span>
+            </label>
+            <p class="consent-text">
+              문의 응대를 위한 최소한의 개인정보를 수집하며, 관련 목적 외에는
+              사용하지 않습니다.
+            </p>
+          </div>
+
+          <div class="form-submit">
+            <button type="submit">문의 보내기</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="logo footer-logo">
+            <span class="logo-stay">Stay</span><span class="logo-j">J</span>
+          </div>
+          <p>
+            시니어의 삶을 품격 있게 설계합니다.<br />
+            잠깐 앱 · 실버주택 매칭 · 가점 계산기
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <div class="footer-col">
+            <h5>서비스</h5>
+            <ul>
+              <li><a href="#detail-1">잠깐 앱</a></li>
+              <li><a href="#detail-2">실버주택 매칭</a></li>
+              <li><a href="#detail-3">가점 계산기</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h5>회사</h5>
+            <ul>
+              <li><a href="#about">회사 소개</a></li>
+              <li><a href="#b2b">제휴 문의</a></li>
+              <li><a href="#contact">문의하기</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h5>법적 고지</h5>
+            <ul>
+              <li><a href="#">개인정보처리방침</a></li>
+              <li><a href="#">이용약관</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 StayJ. All rights reserved.</span>
+        <a href="mailto:contact@stayjkorea.com">contact@stayjkorea.com</a>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
